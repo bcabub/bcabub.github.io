@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Notifications - Department of BCA, Bangalore University">
+    <title>Notifications | Department of BCA - Bangalore University</title>
+    <link rel="icon" type="image/png" href="assets/images/bca-logo.png">
+    <link rel="stylesheet" href="styles/main.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="nav-brand">
+                <img src="assets/images/bca-logo.png" alt="BCA Logo"
+                    style="width: 50px; height: 50px; border-radius: 50%; object-fit: cover;">
+                <div class="nav-title">Department of BCA<span>Bangalore University</span></div>
+            </a>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="achievements.html" class="nav-link">Achievements</a></li>
+                <li><a href="portals.html" class="nav-link">Portals</a></li>
+                <li><a href="contributions.html" class="nav-link">Contributions</a></li>
+                <li><a href="admissions.html" class="nav-link">Admissions</a></li>
+                <li><a href="notifications.html" class="nav-link active">Notifications</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="theme-toggle" aria-label="Toggle theme">🌙</button>
+                <button class="mobile-toggle" aria-label="Menu"><span></span><span></span><span></span></button>
+            </div>
+        </div>
+    </nav>
+    <div class="mobile-overlay"></div>
+
+    <header class="page-header">
+        <div class="container">
+            <h1>Notifications</h1>
+            <p>Stay updated with important announcements and news</p>
+            <nav class="breadcrumb"><a href="index.html">Home</a><span>/</span><span
+                    class="breadcrumb-current">Notifications</span></nav>
+        </div>
+    </header>
+
+    <section class="section">
+        <div class="container">
+            <div class="filter-tabs animate-on-scroll">
+                <button class="filter-tab active" data-filter="all">All</button>
+                <button class="filter-tab" data-filter="admission">Admission</button>
+                <button class="filter-tab" data-filter="recruitment">Recruitment</button>
+                <button class="filter-tab" data-filter="event">Events</button>
+                <button class="filter-tab" data-filter="exam">Exams</button>
+            </div>
+
+            <div class="stagger-children animate-on-scroll"
+                style="display: flex; flex-direction: column; gap: var(--space-md);">
+
+                <!-- Admission Notice -->
+                <div class="notification-item" data-category="admission">
+                    <div class="notification-date"><span class="day">02</span><span class="month">Jan</span></div>
+                    <div class="notification-content">
+                        <h4>BCA Admissions 2026-27 Now Open</h4>
+                        <p>Applications are now being accepted for the new academic session. Apply before March 31,
+                            2026.</p>
+                        <span class="notification-tag admission">Admission</span>
+                    </div>
+                </div>
+
+                <!-- Faculty Recruitment -->
+                <div class="notification-item" data-category="recruitment">
+                    <div class="notification-date"><span class="day">28</span><span class="month">Dec</span></div>
+                    <div class="notification-content">
+                        <h4>Faculty Position: Assistant Professor (Computer Science)</h4>
+                        <p>Applications invited for the post of Assistant Professor. Qualifications: PhD in CS with
+                            NET/SLET.</p>
+                        <span class="notification-tag recruitment">Recruitment</span>
+                    </div>
+                </div>
+
+                <!-- Event -->
+                <div class="notification-item" data-category="event">
+                    <div class="notification-date"><span class="day">20</span><span class="month">Dec</span></div>
+                    <div class="notification-content">
+                        <h4>Tech Fest 2026 - Registration Open</h4>
+                        <p>Annual technical festival featuring coding competitions, hackathons, and workshops. Register
+                            now!</p>
+                        <span class="notification-tag event">Event</span>
+                    </div>
+                </div>
+
+                <!-- Exam Notice -->
+                <div class="notification-item" data-category="exam">
+                    <div class="notification-date"><span class="day">15</span><span class="month">Dec</span></div>
+                    <div class="notification-content">
+                        <h4>End Semester Examination Schedule</h4>
+                        <p>Examination schedule for odd semester 2025-26 has been released. Download from student
+                            portal.</p>
+                        <span class="notification-tag">Exam</span>
+                    </div>
+                </div>
+
+                <!-- Lab Recruitment -->
+                <div class="notification-item" data-category="recruitment">
+                    <div class="notification-date"><span class="day">10</span><span class="month">Dec</span></div>
+                    <div class="notification-content">
+                        <h4>Lab Assistant Position (Contract)</h4>
+                        <p>Walk-in interview for Lab Assistant position on December 20, 2025. Qualification: BCA/B.Sc
+                            IT.</p>
+                        <span class="notification-tag recruitment">Recruitment</span>
+                    </div>
+                </div>
+
+                <!-- Workshop Event -->
+                <div class="notification-item" data-category="event">
+                    <div class="notification-date"><span class="day">05</span><span class="month">Dec</span></div>
+                    <div class="notification-content">
+                        <h4>Workshop on Cloud Computing with AWS</h4>
+                        <p>Two-day hands-on workshop on AWS services. Limited seats available. Register immediately.</p>
+                        <span class="notification-tag event">Event</span>
+                    </div>
+                </div>
+
+                <!-- Admission Update -->
+                <div class="notification-item" data-category="admission">
+                    <div class="notification-date"><span class="day">01</span><span class="month">Dec</span></div>
+                    <div class="notification-content">
+                        <h4>Spot Admission for Vacant Seats</h4>
+                        <p>Spot admission round for remaining vacant seats. Bring original documents for verification.
+                        </p>
+                        <span class="notification-tag admission">Admission</span>
+                    </div>
+                </div>
+
+                <!-- Exam Results -->
+                <div class="notification-item" data-category="exam">
+                    <div class="notification-date"><span class="day">25</span><span class="month">Nov</span></div>
+                    <div class="notification-content">
+                        <h4>Even Semester Results Declared</h4>
+                        <p>Results for even semester examinations 2024-25 have been published on the university portal.
+                        </p>
+                        <span class="notification-tag">Exam</span>
+                    </div>
+                </div>
+
+                <!-- Placement Event -->
+                <div class="notification-item" data-category="event">
+                    <div class="notification-date"><span class="day">20</span><span class="month">Nov</span></div>
+                    <div class="notification-content">
+                        <h4>Campus Placement Drive - TCS & Infosys</h4>
+                        <p>Major IT companies visiting campus for recruitment. Eligible students register by November
+                            25.</p>
+                        <span class="notification-tag event">Event</span>
+                    </div>
+                </div>
+
+                <!-- Scholarship Notice -->
+                <div class="notification-item" data-category="admission">
+                    <div class="notification-date"><span class="day">15</span><span class="month">Nov</span></div>
+                    <div class="notification-content">
+                        <h4>Scholarship Applications Open</h4>
+                        <p>Merit and Need-based scholarship applications for 2025-26 session. Apply through student
+                            portal.</p>
+                        <span class="notification-tag admission">Admission</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Subscribe Section -->
+    <section class="section" style="background: var(--bg-secondary);">
+        <div class="container">
+            <div class="card card-gradient animate-on-scroll" style="text-align: center; padding: var(--space-2xl);">
+                <h2 style="color: white; margin-bottom: var(--space-md);">Never Miss an Update</h2>
+                <p style="color: rgba(255,255,255,0.9); margin-bottom: var(--space-lg);">Subscribe to receive
+                    notifications directly in your inbox.</p>
+                <form
+                    style="display: flex; gap: var(--space-sm); justify-content: center; flex-wrap: wrap; max-width: 500px; margin: 0 auto;">
+                    <input type="email" placeholder="Enter your email"
+                        style="flex: 1; min-width: 200px; padding: 0.75rem 1rem; border-radius: var(--radius-lg); border: none; font-size: 1rem;">
+                    <button type="submit" class="btn btn-secondary">Subscribe</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="nav-brand"><img src="assets/images/bu-logo.png" alt="BU Logo"
+                            style="width: 50px; height: 50px;">
+                        <div class="nav-title" style="color: white;">Department of BCA<span
+                                style="color: var(--gray-400);">Bangalore University</span></div>
+                    </div>
+                    <p>Empowering future technologists.</p>
+                </div>
+                <div>
+                    <h4 class="footer-heading">Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="achievements.html">Achievements</a></li>
+                        <li><a href="admissions.html">Admissions</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="footer-heading">Portals</h4>
+                    <ul class="footer-links">
+                        <li><a href="portals.html">All Portals</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="footer-heading">Contact</h4>
+                    <ul class="footer-links">
+                        <li>📍 Jnana Bharathi, Bangalore</li>
+                        <li>📧 bca@bangaloreuniversity.ac.in</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 Dept of BCA, Bangalore University</p>
+            </div>
+        </div>
+    </footer>
+    <button class="back-to-top" aria-label="Back to top">↑</button>
+    <script src="scripts/main.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Student Contributions - Projects, Research, and Community Work">
+    <title>Contributions | Department of BCA - Bangalore University</title>
+    <link rel="icon" type="image/png" href="assets/images/bca-logo.png">
+    <link rel="stylesheet" href="styles/main.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="nav-brand">
+                <img src="assets/images/bca-logo.png" alt="BCA Department Logo" class="nav-logo"
+                    style="width: 50px; height: 50px; border-radius: 50%; object-fit: cover; background: none;">
+                <div class="nav-title">
+                    Department of BCA
+                    <span>Bangalore University</span>
+                </div>
+            </a>
+
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="achievements.html" class="nav-link">Achievements</a></li>
+                <li><a href="portals.html" class="nav-link">Portals</a></li>
+                <li><a href="contributions.html" class="nav-link active">Contributions</a></li>
+                <li><a href="admissions.html" class="nav-link">Admissions</a></li>
+                <li><a href="notifications.html" class="nav-link">Notifications</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <button class="theme-toggle" aria-label="Toggle theme">🌙</button>
+                <button class="mobile-toggle" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <div class="mobile-overlay"></div>
+
+    <!-- Page Header -->
+    <header class="page-header">
+        <div class="container">
+            <h1>Student Contributions</h1>
+            <p>Showcasing projects, research, and community work by our talented students</p>
+            <nav class="breadcrumb">
+                <a href="index.html">Home</a>
+                <span>/</span>
+                <span class="breadcrumb-current">Contributions</span>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Filter Section -->
+    <section class="section">
+        <div class="container">
+            <div class="filter-tabs animate-on-scroll">
+                <button class="filter-tab active" data-filter="all">All</button>
+                <button class="filter-tab" data-filter="project">Projects</button>
+                <button class="filter-tab" data-filter="research">Research</button>
+                <button class="filter-tab" data-filter="blog">Blogs</button>
+                <button class="filter-tab" data-filter="opensource">Open Source</button>
+            </div>
+
+            <div class="grid grid-3 stagger-children animate-on-scroll">
+                <!-- Project 1 -->
+                <div class="card contribution-card" data-category="project">
+                    <div class="contribution-image">🛒</div>
+                    <div class="contribution-tags">
+                        <span class="contribution-tag">React</span>
+                        <span class="contribution-tag">Node.js</span>
+                        <span class="contribution-tag">MongoDB</span>
+                    </div>
+                    <h3 class="card-title">E-Commerce Platform</h3>
+                    <p class="card-text">A full-stack e-commerce solution with payment integration, inventory
+                        management, and admin dashboard.</p>
+                    <div class="contribution-author">
+                        <div class="contribution-avatar">RS</div>
+                        <div class="contribution-author-info">
+                            <strong>Rahul Sharma</strong>
+                            <span>Final Year • 2025</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="card contribution-card" data-category="research">
+                    <div class="contribution-image" style="background: linear-gradient(135deg, #14b8a6, #06b6d4);">🤖
+                    </div>
+                    <div class="contribution-tags">
+                        <span class="contribution-tag">Python</span>
+                        <span class="contribution-tag">TensorFlow</span>
+                        <span class="contribution-tag">AI/ML</span>
+                    </div>
+                    <h3 class="card-title">AI Healthcare Diagnosis</h3>
+                    <p class="card-text">Machine learning model for early detection of diseases from medical imaging
+                        with 94% accuracy.</p>
+                    <div class="contribution-author">
+                        <div class="contribution-avatar">PP</div>
+                        <div class="contribution-author-info">
+                            <strong>Priya Patel</strong>
+                            <span>Final Year • 2025</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="card contribution-card" data-category="project">
+                    <div class="contribution-image" style="background: linear-gradient(135deg, #f59e0b, #ef4444);">📱
+                    </div>
+                    <div class="contribution-tags">
+                        <span class="contribution-tag">Flutter</span>
+                        <span class="contribution-tag">Firebase</span>
+                        <span class="contribution-tag">Dart</span>
+                    </div>
+                    <h3 class="card-title">Campus Connect App</h3>
+                    <p class="card-text">Mobile app for students to access attendance, timetables, notifications, and
+                        campus resources.</p>
+                    <div class="contribution-author">
+                        <div class="contribution-avatar">AK</div>
+                        <div class="contribution-author-info">
+                            <strong>Amit Kumar</strong>
+                            <span>Third Year • 2026</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Blog 1 -->
+                <div class="card contribution-card" data-category="blog">
+                    <div class="contribution-image" style="background: linear-gradient(135deg, #8b5cf6, #ec4899);">📝
+                    </div>
+                    <div class="contribution-tags">
+                        <span class="contribution-tag">Web Dev</span>
+                        <span class="contribution-tag">Tutorial</span>
+                    </div>
+                    <h3 class="card-title">Getting Started with React 18</h3>
+                    <p class="card-text">A comprehensive guide for beginners to understand React's new concurrent
+                        features and hooks.</p>
+                    <div class="contribution-author">
+                        <div class="contribution-avatar">SR</div>
+                        <div class="contribution-author-info">
+                            <strong>Sneha Reddy</strong>
+                            <span>Second Year • 2027</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Open Source 1 -->
+                <div class="card contribution-card" data-category="opensource">
+                    <div class="contribution-image" style="background: linear-gradient(135deg, #22c55e, #14b8a6);">🌐
+                    </div>
+                    <div class="contribution-tags">
+                        <span class="contribution-tag">JavaScript</span>
+                        <span class="contribution-tag">NPM</span>
+                        <span class="contribution-tag">Open Source</span>
+                    </div>
+                    <h3 class="card-title">Form Validator Library</h3>
+                    <p class="card-text">Lightweight JavaScript form validation library with 500+ GitHub stars and
+                        active community.</p>
+                    <div class="contribution-author">
+                        <div class="contribution-avatar">VN</div>
+                        <div class="contribution-author-info">
+                            <strong>Vikram Naidu</strong>
+                            <span>Third Year • 2026</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Research 2 -->
+                <div class="card contribution-card" data-category="research">
+                    <div class="contribution-image" style="background: linear-gradient(135deg, #0ea5e9, #6366f1);">🔐
+                    </div>
+                    <div class="contribution-tags">
+                        <span class="contribution-tag">Blockchain</span>
+                        <span class="contribution-tag">Security</span>
+                        <span class="contribution-tag">Research</span>
+                    </div>
+                    <h3 class="card-title">Blockchain Voting System</h3>
+                    <p class="card-text">Research paper on secure electronic voting using blockchain technology,
+                        published in IEEE.</p>
+                    <div class="contribution-author">
+                        <div class="contribution-avatar">KG</div>
+                        <div class="contribution-author-info">
+                            <strong>Kavya Gowda</strong>
+                            <span>Final Year • 2025</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="card contribution-card" data-category="project">
+                    <div class="contribution-image" style="background: linear-gradient(135deg, #ec4899, #f43f5e);">🎓
+                    </div>
+                    <div class="contribution-tags">
+                        <span class="contribution-tag">Python</span>
+                        <span class="contribution-tag">Django</span>
+                        <span class="contribution-tag">PostgreSQL</span>
+                    </div>
+                    <h3 class="card-title">Learning Management System</h3>
+                    <p class="card-text">Complete LMS with course management, video streaming, quizzes, and progress
+                        tracking.</p>
+                    <div class="contribution-author">
+                        <div class="contribution-avatar">AM</div>
+                        <div class="contribution-author-info">
+                            <strong>Arjun Mehta</strong>
+                            <span>Final Year • 2025</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Blog 2 -->
+                <div class="card contribution-card" data-category="blog">
+                    <div class="contribution-image" style="background: linear-gradient(135deg, #f59e0b, #d97706);">💡
+                    </div>
+                    <div class="contribution-tags">
+                        <span class="contribution-tag">Career</span>
+                        <span class="contribution-tag">Tips</span>
+                    </div>
+                    <h3 class="card-title">How I Got Placed at Google</h3>
+                    <p class="card-text">Journey from BCA to Google - interview preparation, DSA tips, and what actually
+                        works.</p>
+                    <div class="contribution-author">
+                        <div class="contribution-avatar">RG</div>
+                        <div class="contribution-author-info">
+                            <strong>Rohan Gupta</strong>
+                            <span>Alumni • 2024</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Open Source 2 -->
+                <div class="card contribution-card" data-category="opensource">
+                    <div class="contribution-image" style="background: linear-gradient(135deg, #7c3aed, #4f46e5);">⚡
+                    </div>
+                    <div class="contribution-tags">
+                        <span class="contribution-tag">TypeScript</span>
+                        <span class="contribution-tag">CLI</span>
+                        <span class="contribution-tag">DevTools</span>
+                    </div>
+                    <h3 class="card-title">Project Scaffolding CLI</h3>
+                    <p class="card-text">CLI tool to quickly scaffold React, Vue, or Angular projects with best
+                        practices built-in.</p>
+                    <div class="contribution-author">
+                        <div class="contribution-avatar">DS</div>
+                        <div class="contribution-author-info">
+                            <strong>Deepak Singh</strong>
+                            <span>Third Year • 2026</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Submit Contribution CTA -->
+    <section class="section" style="background: var(--bg-secondary);">
+        <div class="container">
+            <div class="card card-gradient animate-on-scroll" style="text-align: center; padding: var(--space-2xl);">
+                <h2 style="color: white; margin-bottom: var(--space-md);">Have a Project to Showcase?</h2>
+                <p style="color: rgba(255,255,255,0.9); max-width: 600px; margin: 0 auto var(--space-xl);">
+                    Submit your projects, research papers, blog posts, or open source contributions to be featured on
+                    our website.
+                </p>
+                <div class="flex-center gap-md" style="flex-wrap: wrap;">
+                    <a href="portals.html" class="btn btn-secondary btn-lg">Submit Your Contribution</a>
+                    <a href="#guidelines" class="btn btn-outline btn-lg" style="border-color: white; color: white;">View
+                        Guidelines</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contribution Guidelines -->
+    <section class="section" id="guidelines">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <h2>Contribution Guidelines</h2>
+                <p>Follow these guidelines to get your work featured</p>
+            </div>
+
+            <div class="grid grid-4 stagger-children animate-on-scroll">
+                <div class="card text-center">
+                    <div style="font-size: 2.5rem; margin-bottom: var(--space-md);">1️⃣</div>
+                    <h4>Quality Work</h4>
+                    <p class="card-text">Ensure your project is functional, well-documented, and follows coding best
+                        practices.</p>
+                </div>
+                <div class="card text-center">
+                    <div style="font-size: 2.5rem; margin-bottom: var(--space-md);">2️⃣</div>
+                    <h4>GitHub Repository</h4>
+                    <p class="card-text">Host your code on GitHub with a proper README, license, and contribution
+                        guidelines.</p>
+                </div>
+                <div class="card text-center">
+                    <div style="font-size: 2.5rem; margin-bottom: var(--space-md);">3️⃣</div>
+                    <h4>Documentation</h4>
+                    <p class="card-text">Include project description, screenshots, demo links, and installation
+                        instructions.</p>
+                </div>
+                <div class="card text-center">
+                    <div style="font-size: 2.5rem; margin-bottom: var(--space-md);">4️⃣</div>
+                    <h4>Faculty Review</h4>
+                    <p class="card-text">Get approval from your project guide or any faculty member before submission.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="nav-brand">
+                        <img src="assets/images/bu-logo.png" alt="Bangalore University Logo"
+                            style="width: 50px; height: 50px; object-fit: contain;">
+                        <div class="nav-title" style="color: white;">
+                            Department of BCA
+                            <span style="color: var(--gray-400);">Bangalore University</span>
+                        </div>
+                    </div>
+                    <p>Empowering students with cutting-edge computer application skills.</p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Facebook">📘</a>
+                        <a href="#" aria-label="Twitter">🐦</a>
+                        <a href="#" aria-label="LinkedIn">💼</a>
+                        <a href="#" aria-label="Instagram">📷</a>
+                    </div>
+                </div>
+
+                <div>
+                    <h4 class="footer-heading">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="achievements.html">Achievements</a></li>
+                        <li><a href="contributions.html">Contributions</a></li>
+                        <li><a href="admissions.html">Admissions</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="footer-heading">Portals</h4>
+                    <ul class="footer-links">
+                        <li><a href="portals.html">Attendance Portal</a></li>
+                        <li><a href="portals.html">Research Portal</a></li>
+                        <li><a href="portals.html">News Portal</a></li>
+                        <li><a href="portals.html">Project Portal</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="footer-heading">Contact</h4>
+                    <ul class="footer-links">
+                        <li>📍 Jnana Bharathi Campus</li>
+                        <li>📍 Bangalore - 560056</li>
+                        <li>📧 bca@bangaloreuniversity.ac.in</li>
+                        <li>📞 +91-80-2296-1001</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>© 2026 Department of BCA, Bangalore University. All rights reserved.</p>
+                <p>Designed with ❤️ for Future Technologists</p>
+            </div>
+        </div>
+    </footer>
+
+    <button class="back-to-top" aria-label="Back to top">↑</button>
+    <script src="scripts/main.js"></script>
+</body>
+
+</html>
